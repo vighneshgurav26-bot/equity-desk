@@ -708,6 +708,24 @@
  ],
  "journal": [
   {
+   "id": 775,
+   "ts": "2026-12-01T05:48:37+05:30",
+   "kind": "ERROR",
+   "symbol": "",
+   "headline": "review failed",
+   "detail": "401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages",
+   "payload": "{}"
+  },
+  {
+   "id": 774,
+   "ts": "2026-12-01T05:48:37+05:30",
+   "kind": "IDLE",
+   "symbol": "",
+   "headline": "Market closed",
+   "detail": "Tue 01 Dec 05:48 IST",
+   "payload": "{}"
+  },
+  {
    "id": 773,
    "ts": "2026-11-30T20:30:01+05:30",
    "kind": "ERROR",
@@ -1767,24 +1785,6 @@
    "symbol": "",
    "headline": "Market closed",
    "detail": "Thu 22 Oct 20:03 IST",
-   "payload": "{}"
-  },
-  {
-   "id": 655,
-   "ts": "2026-10-22T14:44:38+05:30",
-   "kind": "ERROR",
-   "symbol": "",
-   "headline": "review failed",
-   "detail": "401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages",
-   "payload": "{}"
-  },
-  {
-   "id": 654,
-   "ts": "2026-10-22T14:44:38+05:30",
-   "kind": "ERROR",
-   "symbol": "HCLTECH",
-   "headline": "debate HCLTECH failed",
-   "detail": "401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages",
    "payload": "{}"
   }
  ]
