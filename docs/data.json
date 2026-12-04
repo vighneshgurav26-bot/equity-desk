@@ -716,6 +716,24 @@
  ],
  "journal": [
   {
+   "id": 791,
+   "ts": "2026-12-05T01:22:22+05:30",
+   "kind": "ERROR",
+   "symbol": "",
+   "headline": "review failed",
+   "detail": "401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages",
+   "payload": "{}"
+  },
+  {
+   "id": 790,
+   "ts": "2026-12-05T01:22:22+05:30",
+   "kind": "IDLE",
+   "symbol": "",
+   "headline": "Market closed",
+   "detail": "Sat 05 Dec 01:22 IST",
+   "payload": "{}"
+  },
+  {
    "id": 789,
    "ts": "2026-12-04T19:30:39+05:30",
    "kind": "ERROR",
@@ -1776,24 +1794,6 @@
    "headline": "Clean structure: ['RELIANCE', 'HDFCBANK', 'INFY', 'TCS', 'SBIN', 'AXISBANK', 'KOTAKBANK', 'BHARTIARTL', 'LT', 'ITC', 'BAJFINANCE', 'MARUTI', 'TATASTEEL', 'HINDALCO', 'TITAN', 'HCLTECH', 'NESTLEIND', 'WIPRO', 'POWERGRID', 'NTPC', 'ASIANPAINT']",
    "detail": "SBIN:dist/down s=9.04 | NESTLEIND:acc s=5.84 | ITC:dist/down s=1.85 | INFY:dist/down s=1.69 | ASIANPAINT:dist/down s=1.6 | HINDALCO:dist/down s=1.42 | TATASTEEL:dist/down s=0.99 | WIPRO:dist/down s=0.94 | KOTAKBANK:markup s=0.88 | NTPC:dist/down s=0.71 | BHARTIARTL:dist/down s=0.61 | TITAN:acc s=0.55",
    "payload": "{\"ranking\": [{\"symbol\": \"SBIN\", \"phase\": \"dist/down\", \"score\": 9.04, \"tradable\": true, \"why\": []}, {\"symbol\": \"NESTLEIND\", \"phase\": \"acc\", \"score\": 5.84, \"tradable\": true, \"why\": []}, {\"symbol\": \"ITC\", \"phase\": \"dist/down\", \"score\": 1.85, \"tradable\": true, \"why\": []}, {\"symbol\": \"INFY\", \"phase\": \"dist/down\", \"score\": 1.69, \"tradable\": true, \"why\": []}, {\"symbol\": \"ASIANPAINT\", \"phase\": \"dist/down\", \"score\": 1.6, \"tradable\": true, \"why\": []}, {\"symbol\": \"HINDALCO\", \"phase\": \"dist/down\", \"score\": 1.42, \"tradable\": true, \"why\": []}, {\"symbol\": \"TATASTEEL\", \"phase\": \"dist/down\", \"score\": 0.99, \"tradable\": true, \"why\": []}, {\"symbol\": \"WIPRO\", \"phase\": \"dist/down\", \"score\": 0.94, \"tradable\": true, \"why\": []}, {\"symbol\": \"KOTAKBANK\", \"phase\": \"markup\", \"score\": 0.88, \"tradable\": true, \"why\": []}, {\"symbol\": \"NTPC\", \"phase\": \"dist/down\", \"score\": 0.71, \"tradable\": true, \"why\": []}, {\"symbol\": \"BHARTIARTL\", \"phase\": \"dist/down\", \"score\": 0.61, \"tradable\": true, \"why\": []}, {\"symbol\": \"TITAN\", \"phase\": \"acc\", \"score\": 0.55, \"tradable\": true, \"why\": []}, {\"symbol\": \"AXISBANK\", \"phase\": \"dist/down\", \"score\": 0.46, \"tradable\": true, \"why\": []}, {\"symbol\": \"POWERGRID\", \"phase\": \"dist/down\", \"score\": 0.43, \"tradable\": true, \"why\": []}, {\"symbol\": \"LT\", \"phase\": \"dist/down\", \"score\": 0.14, \"tradable\": true, \"why\": []}, {\"symbol\": \"SUNPHARMA\", \"phase\": \"dist/down\", \"score\": 0.14, \"tradable\": false, \"why\": [\"phase conf 0.4\"]}, {\"symbol\": \"MARUTI\", \"phase\": \"dist/down\", \"score\": 0.12, \"tradable\": true, \"why\": []}, {\"symbol\": \"ULTRACEMCO\", \"phase\": \"dist/down\", \"score\": 0.1, \"tradable\": false, \"why\": [\"phase conf 0.4\"]}, {\"symbol\": \"RELIANCE\", \"phase\": \"dist/down\", \"score\": 0.05, \"tradable\": true, \"why\": []}, {\"symbol\": \"HCLTECH\", \"phase\": \"dist/down\", \"score\": 0.02, \"tradable\": true, \"why\": []}, {\"symbol\": \"HDFCBANK\", \"phase\": \"dist/down\", \"score\": 0.0, \"tradable\": true, \"why\": []}, {\"symbol\": \"ICICIBANK\", \"phase\": \"dist/down\", \"score\": 0.0, \"tradable\": false, \"why\": [\"phase conf 0.4\"]}, {\"symbol\": \"TCS\", \"phase\": \"dist/down\", \"score\": 0.0, \"tradable\": true, \"why\": []}, {\"symbol\": \"BAJFINANCE\", \"phase\": \"acc\", \"score\": 0.0, \"tradable\": true, \"why\": []}]}"
-  },
-  {
-   "id": 671,
-   "ts": "2026-10-26T23:06:57+05:30",
-   "kind": "ERROR",
-   "symbol": "",
-   "headline": "review failed",
-   "detail": "401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages",
-   "payload": "{}"
-  },
-  {
-   "id": 670,
-   "ts": "2026-10-26T23:06:57+05:30",
-   "kind": "IDLE",
-   "symbol": "",
-   "headline": "Market closed",
-   "detail": "Mon 26 Oct 23:06 IST",
-   "payload": "{}"
   }
  ]
 }
