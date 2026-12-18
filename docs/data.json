@@ -728,6 +728,24 @@
  ],
  "journal": [
   {
+   "id": 832,
+   "ts": "2026-12-18T15:53:48+05:30",
+   "kind": "ERROR",
+   "symbol": "",
+   "headline": "review failed",
+   "detail": "401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages",
+   "payload": "{}"
+  },
+  {
+   "id": 831,
+   "ts": "2026-12-18T15:53:48+05:30",
+   "kind": "IDLE",
+   "symbol": "",
+   "headline": "Market closed",
+   "detail": "Fri 18 Dec 15:53 IST",
+   "payload": "{}"
+  },
+  {
    "id": 830,
    "ts": "2026-12-17T22:48:54+05:30",
    "kind": "ERROR",
@@ -1783,24 +1801,6 @@
   {
    "id": 713,
    "ts": "2026-11-09T18:07:48+05:30",
-   "kind": "ERROR",
-   "symbol": "",
-   "headline": "review failed",
-   "detail": "401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages",
-   "payload": "{}"
-  },
-  {
-   "id": 712,
-   "ts": "2026-11-09T18:07:48+05:30",
-   "kind": "IDLE",
-   "symbol": "",
-   "headline": "Market closed",
-   "detail": "Mon 09 Nov 18:07 IST",
-   "payload": "{}"
-  },
-  {
-   "id": 711,
-   "ts": "2026-11-06T23:51:56+05:30",
    "kind": "ERROR",
    "symbol": "",
    "headline": "review failed",
